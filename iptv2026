@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1,Rudaw HD
+http://streaming.icdn365.net/live/ku/ku/unit/rudaw_4k/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Channel 8 HD
+https://live.channel8.com/Channel8-Kurdish/tracks-v4a1/mono.m3u8
+#EXTINF:-1,NRT NEWS HD
+https://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1,AVA HD
+https://ava4.store/upload/images/720.m3u8
+#EXTINF:-1,kurdistan24 HD
+http://streaming.icdn365.net/live/ku/ku/unit/k24_4k/tracks-v1a1/mono.m3u8
